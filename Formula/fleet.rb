@@ -86,10 +86,10 @@ class Fleet < Formula
 
   desc "Work router and board for AI coding agents"
   homepage "https://github.com/singhlabsllc/homebrew-fleet"
-  url "https://fleet-feedback-relay.singhlabsllc.workers.dev/download/v5.17.1/fleet_command-5.17.1.tar.gz",
+  url "https://fleet-feedback-relay.singhlabsllc.workers.dev/download/v5.18.0/fleet_command-5.18.0.tar.gz",
       using: FleetInviteDownloadStrategy
-  sha256 "f41cf5c95223522d31acbdeed1ebd9ea39d35f1eb99ccc87162e6542e92502e0"
-  version "5.17.1"
+  sha256 "1ace66def2c50d96ec523f98ae1715e1c9a0dafb32c2db2feca570c8a06578c5"
+  version "5.18.0"
 
   # No `depends_on "python@3.13"`, on purpose (fleet#440). The venv is built on macOS's own
   # /usr/bin/python3, the Command Line Tools' Python (3.9 on current macOS), which brew
