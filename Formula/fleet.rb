@@ -76,8 +76,10 @@ class FleetInviteDownloadStrategy < CurlDownloadStrategy
     end
   end
 
-  def _curl_args
-    super + ["--max-redirs", "0", "--header", "X-Fleet-Invite: #{invite}"]
+  # Homebrew 7 passes the request url (`_curl_args(request_url = url)`); a zero-arity override raised
+  # "wrong number of arguments (given 1, expected 0)" on every fetch, so no upgrade could even download.
+  def _curl_args(request_url = url)
+    super(request_url) + ["--max-redirs", "0", "--header", "X-Fleet-Invite: #{invite}"]
   end
 end
 
