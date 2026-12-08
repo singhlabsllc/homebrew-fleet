@@ -1,6 +1,6 @@
 cask "fleet-next" do
-  version "0.13.1"
-  sha256 "ec337fe3aef1e0a3029d3fcfe1cba706214310ef6fd473c3e20a3dc8146ddc60"
+  version "0.14.0"
+  sha256 "ad6afe5a5ff0f31a4e2eb5efcd32249e0a992a157f503b53773aa7837e50386b"
 
   url "https://github.com/singhlabsllc/homebrew-fleet/releases/download/fleet-next-v#{version}/Fleet-Next-#{version}-macos-arm64.tar.gz"
   name "Fleet Next"
@@ -8,6 +8,7 @@ cask "fleet-next" do
   homepage "https://github.com/singhlabsllc/homebrew-fleet"
 
   depends_on macos: :monterey
+  depends_on formula: "tmux"
 
   app "Fleet.app", target: "Fleet Next.app"
   binary "#{appdir}/Fleet Next.app/Contents/MacOS/fleet-next-desktop", target: "fleet-next"
