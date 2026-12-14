@@ -1,6 +1,6 @@
 cask "fleet-next" do
-  version "0.29.2"
-  sha256 "ec3d5ba80d89336d06c56506d94a7e513eab6bfd3545f6a4cc0768479b38a2d9"
+  version "0.30.0"
+  sha256 "0a3c5bc47317e99d04612c1382026ea29f3a086afbb90cc1f3a49341e0381053"
 
   url "https://github.com/singhlabsllc/homebrew-fleet/releases/download/fleet-next-v#{version}/Fleet-Next-#{version}-macos-arm64.tar.gz"
   name "Fleet Next"
